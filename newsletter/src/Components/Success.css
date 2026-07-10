@@ -1,20 +1,100 @@
-@media(max-width:768px){
-
 .success-container{
 
-    width:100%;
-    min-height:100vh;
+width:420px;
 
-    border-radius:0;
+background:white;
 
-    padding:35px;
+padding:45px;
 
-    justify-content:center;
+border-radius:25px;
+
+display:flex;
+
+flex-direction:column;
+
+gap:25px;
+
+box-shadow:0 20px 60px rgba(0,0,0,.25);
+
+}
+
+.success-container img{
+
+width:60px;
+
 }
 
 .success-container h1{
 
-    font-size:42px;
+font-size:48px;
+
+color:hsl(234,29%,20%);
+
+line-height:1;
+
 }
 
+.success-container p{
+
+line-height:1.6;
+
+color:hsl(235,18%,26%);
+
+}
+
+.success-container button{
+
+padding:18px;
+
+border:none;
+
+border-radius:10px;
+
+background:hsl(234,29%,20%);
+
+color:white;
+
+font-size:16px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.success-container button:hover{
+
+background:hsl(4,100%,67%);
+
+}
+@media (max-width: 768px) {
+    body{
+        margin:0;
+        padding:0;
+        background:white;
+    }
+
+    .success-container{
+        width:100%;
+        height:100vh;
+        border-radius:0;
+        padding:40px 24px;
+        box-sizing:border-box;
+        box-shadow:none;
+        justify-content:space-between;
+    }
+
+    .success-container img{
+        width:64px;
+    }
+
+    .success-container h1{
+        font-size:42px;
+    }
+
+    .success-container button{
+        width:100%;
+    }
 }
